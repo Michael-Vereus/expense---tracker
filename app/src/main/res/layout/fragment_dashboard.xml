@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".fragment.DashboardFragment">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Expenses vs Revenue"
+        android:textColor="@color/black"
+        android:fontFamily="serif-monospace"
+        android:gravity="center"
+        android:layout_margin="20dp"
+    />
+
+    <com.github.mikephil.charting.charts.PieChart
+
+        android:id="@+id/piechart"
+        android:background="@drawable/input_bg"
+        android:layout_marginHorizontal="30dp"
+        android:layout_width="match_parent"
+        android:layout_height="300dp"
+        android:padding="16dp"
+    />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="@color/black"
+        android:fontFamily="serif-monospace"
+        android:text="Daily Expenses, Last Week"
+        android:gravity="center"
+        android:layout_margin="20dp"
+    />
+
+    <com.github.mikephil.charting.charts.BarChart
+        android:id="@+id/barchart"
+        android:background="@drawable/input_bg"
+        android:layout_width="match_parent"
+        android:layout_height="250dp"
+        android:layout_marginHorizontal="30dp"
+        android:padding="16dp"
+    />
+
+</LinearLayout>
